@@ -197,5 +197,3 @@ FileBeat:
 - fields -- tudunk még egy mezőt hozzáadni a bejövő logokhoz
 - parser -- többféle van, ndjson-t használjuk
 - outputnál ip:port (elastic portja, alapból 9200) (username/password/ssl)
-
-(9. óra)
