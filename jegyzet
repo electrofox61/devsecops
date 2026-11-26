@@ -178,7 +178,24 @@ docker stop nev && docker rm nev (container törlés)
 
 ElasticSearch (OpenSearch)
 (ELK stash - ez a három réteg alkalmazása)
+
 - Logok rendszerezéséhez van, ezeket a logokat egy másik alkalmazás (log shipper) gyűjti, és vizualizációhoz kell egy másik
 - Log shipperek: FileBeat (több erőforrás, több formátum), FluentBit (kevesebb erőforrás, kevesebb formátumot ismer fel) vagy LogSearch (régebbi)
 - Vizualizáció: Kibana vagy OpenSearch Dashboard
 - egy fájl lehet sok log, vagy lehet több fájl és mindegyik egy külön log
+
+Beállítás:
+- compose fájl
+- .env -> elastic/kibana password, mem_limit; a port az a külső/host gép portja
+
+(9. óra)
+
+FileBeat:
+- feltelepíteni a konténerre (online guide)
+- input path
+- fields under root -- egy mappa alatt van minden, nincs napokra szabva
+- fields -- tudunk még egy mezőt hozzáadni a bejövő logokhoz
+- parser -- többféle van, ndjson-t használjuk
+- outputnál ip:port (elastic portja, alapból 9200) (username/password/ssl)
+
+(9. óra)
